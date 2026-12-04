@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini E-Commerce Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="shop-header">
+    <h1>Craft &amp; Desk Mini Shop</h1>
+    <p>Browse items, update your cart, and preview a demo order summary.</p>
+  </header>
+
+  <main class="shop-layout">
+    <section aria-labelledby="catalog-heading">
+      <h2 id="catalog-heading">Products</h2>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <aside class="cart-panel" aria-labelledby="cart-heading">
+      <h2 id="cart-heading">Shopping Cart (<span id="cart-count">0</span>)</h2>
+      <div id="cart-container"></div>
+
+      <div class="summary-box">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="subtotal-amount">₹0</span>
+        </div>
+        <div class="summary-row">
+          <span>Delivery Fee</span>
+          <span id="delivery-amount">₹0</span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Grand Total</span>
+          <span id="grand-total-amount">₹0</span>
+        </div>
+      </div>
+
+      <button id="checkout-btn" type="button" class="checkout-btn" disabled>
+        Preview Checkout
+      </button>
+    </aside>
+  </main>
+
+  <dialog id="checkout-dialog" class="checkout-dialog">
+    <h2>Order Summary (Demonstration)</h2>
+    <p class="demo-note">Demonstration only — no real payment or card details are collected.</p>
+    <div id="checkout-items"></div>
+    <p id="checkout-total" class="checkout-total"></p>
+    <div class="dialog-actions">
+      <button id="confirm-demo-btn" type="button" class="primary-btn">Place Demo Order</button>
+      <button id="close-dialog-btn" type="button" class="secondary-btn">Close</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+  </html>
